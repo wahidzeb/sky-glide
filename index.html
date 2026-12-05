@@ -217,6 +217,10 @@ body:not(.ads-on) .adslot{display:none!important}
  #titleBtns .btn.big{padding-top:7px;padding-bottom:7px}
 }
 @media (orientation:landscape) and (max-height:500px){#scrSettings .paper{display:grid;grid-template-columns:1fr 1fr;column-gap:18px}#scrSettings .paper .set:last-child{grid-column:1/-1}#scrSettings .set{padding-top:4px;padding-bottom:4px}#scrSettings .wrap{gap:6px}#scrSettings .credit{display:none}}
+/* 1205 QA polish: Share stays off during play (shown on menus, pause and results); the title-only Guide/About/Privacy bar never lingers on other screens; Adventure list keeps room at the bottom on short landscape */
+body:has(#hud:not(.hidden)):not(:has(#scrPause:not(.hidden))):not(:has(#scrResults:not(.hidden))) #zgShare{display:none!important}
+body:has(#scrTitle.hidden) #zg-info{display:none!important}
+@media (orientation:landscape) and (max-height:500px){#scrWorlds{padding-bottom:calc(env(safe-area-inset-bottom) + 48px)}}
 </style><meta name="google-adsense-account" content="ca-pub-1924890349431110">
 <!--zg-ld--><script type="application/ld+json">{"@context": "https://schema.org", "@type": "VideoGame", "name": "Sky Glide", "url": "https://zaibgames.com/sky-glide/", "description": "Sky Glide by Zaib - fly a paper plane through classrooms, parks, rooftops, storms and space.", "genre": "Arcade", "applicationCategory": "Game", "operatingSystem": "Any", "gamePlatform": ["Web browser", "Mobile web browser"], "playMode": "SinglePlayer", "inLanguage": "en", "isAccessibleForFree": true, "author": {"@type": "Person", "name": "Zaib"}, "publisher": {"@type": "Organization", "name": "Games by Zaib", "url": "https://zaibgames.com/"}, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD", "availability": "https://schema.org/InStock"}, "image": "https://zaibgames.com/sky-glide/og.jpg"}</script><!--/zg-ld-->
 </head>
